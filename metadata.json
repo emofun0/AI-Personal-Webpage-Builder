@@ -1,0 +1,5 @@
+{
+  "name": "AI Personal Website Builder",
+  "description": "An application that builds a visually stunning, animated personal website from any resume input using AI. It generates illustrative images for projects and experiences, and provides a toolbar for fine-tuning the design, layout, and content.",
+  "requestFramePermissions": []
+}
